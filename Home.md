@@ -79,13 +79,11 @@
 
 ~ подразумевается, что space для хранения позиции бинлога имеет следующую конфигурацию в Tarantool (вместо xx подставить значение конфигурационного параметра binlog_pos_space):  
 
-    ```
     space[xx].enabled = 1
     space[xx].index[0].type = "HASH"
     space[xx].index[0].unique = 1
     space[xx].index[0].key_field[0].fieldno = 0
     space[xx].index[0].key_field[0].type = "NUM"
-    ```
 
 ## Параметры запуска
 
