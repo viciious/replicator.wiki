@@ -189,7 +189,7 @@ mappings = (
 
         simple_filter : {
             negate = TRUE;
-            column = "Slot";
+            column = "Grp";
             values = [ 2406L, 5634L ];
         };
     }
